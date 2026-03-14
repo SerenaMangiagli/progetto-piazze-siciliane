@@ -1,0 +1,16 @@
+.header{
+            min-height: 30px; 
+            background-color: green;
+            display: flex;
+        }
+        .footer{
+            height: 50px; 
+            background-color: green;
+        }
+        body {margin:0%;
+        position:relative;
+        
+        }
+        .body{
+           min-height: calc(100vh - 30px);
+        }

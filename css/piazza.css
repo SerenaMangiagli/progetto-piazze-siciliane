@@ -1,0 +1,11 @@
+div.piazzaImg>img{
+    max-width: 100%;
+    max-height: 500px;
+}
+div.piazzaImg{
+    display:flex;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+}
